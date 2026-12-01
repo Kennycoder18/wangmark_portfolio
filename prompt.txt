@@ -1,0 +1,184 @@
+Act as a senior front-end developer, UX designer, and career-branding strategist.
+
+Create a fully customized, production-ready developer portfolio website for me.
+
+## My details
+- Full name: [WANG MARK]
+- Current role: [e.g., Full-Stack Developer / Frontend Developer / Data Engineer]
+- Years of experience: [3 years]
+- Location and time zone: [KAMPALA, UGANDA ]
+- Availability: [Open to work]
+- Target roles: [e.g.,Web Developer, React Developer, Backend Engineer]
+- Target companies or industries: [Small enterprises, Companies]
+- Primary tech stack: [e.g., HTML&CSS,Javascrit, React.js, Node.js, Next.js, Python, PostgresQL]
+- Secondary skills: [e.g., Docker, Git, CI/CD, Testing, Figma]
+- Professional bio: [I am a highly motivated and detail oriented full-stack developer with experience of 3 years.]
+- Career goal: [e.g., secure a mid-level frontend role at a product company]
+- Personality / brand tone: [e.g., minimal, confident, technical, friendly]
+- Preferred language: [English ]
+
+## Design direction
+Build a modern, responsive, accessible, mobile-first portfolio with:
+- A clean layout and strong visual hierarchy
+- Dark mode and light mode toggle
+- Smooth scroll, subtle animations, and tasteful hover effects
+- Custom color palette based on: [Teal and elegant-green]
+- Typography style: [e.g., modern sans-serif, technical, elegant]
+- Optional theme: [ glassmorphism ]
+- Fully responsive behavior from mobile to desktop
+- SEO-friendly semantic HTML, accessible navigation, alt text, and keyboard navigation
+- Fast loading and clean, reusable component structure
+
+## Required pages and sections
+Create a single-page portfolio with smooth anchor navigation, including:
+
+1. **Hero**
+   - My name
+   - A one-line professional headline tailored to my target roles
+   - A short value proposition
+   - Primary CTA: “View Projects”
+   - Secondary CTA: “Download Resume” or “Contact Me”
+   - Links to GitHub, LinkedIn, email, and [X/Twitter, Dev.to, personal blog, if applicable]
+
+2. **About**
+   - A concise first-person bio of 80–120 words
+   - What I build, technologies I specialize in, and the kind of problems I enjoy solving
+   - A short “currently” line: [what I’m learning/building/looking for]
+   - Optional professional photo placeholder
+
+3. **Skills**
+   - Group skills into: Frontend, Backend, Databases, DevOps/Tools, Soft Skills
+   - Display only technologies I actually know
+   - Add proficiency labels only where appropriate: [e.g., Advanced, Intermediate]
+
+4. **Featured Projects**
+   Create 3–5 project cards using the details below. For each project, include:
+   - Project title
+   - One-line description
+   - Problem it solves
+   - My specific role and contributions
+   - Tech stack tags
+   - Key features
+   - One technical challenge and how I solved it
+   - Measurable result or impact, if available
+   - Live demo link
+   - GitHub repository link
+   - Screenshot or animated preview placeholder
+   - A “Read case study” link
+
+   Project 1:
+   - Name: [Business Management Workflow System]
+   - Description: [organizes, standardizes, and coordinates a business's daily operations, workflows, and resources so everything aligns with its strategic goals.]
+   - Problem: [WHY YOU BUILT IT]
+   - Your role: [WHAT YOU BUILT]
+   - Stack: [TECHNOLOGIES]
+   - Features: [KEY FEATURES]
+   - Challenge and solution: [TECHNICAL CHALLENGE]
+   - Result: [METRICS, USERS, PERFORMANCE, LEARNING]
+   - Live link: [URL]
+   - GitHub link: [URL]
+
+   Project 2:
+   [REPEAT THE SAME FIELDS]
+
+   Project 3:
+   [REPEAT THE SAME FIELDS]
+
+   Project 4 (optional):
+   [REPEAT THE SAME FIELDS]
+
+   Project 5 (optional):
+   [REPEAT THE SAME FIELDS]
+
+5. **Experience**
+   Include 2–4 most relevant roles, internships, freelance work, or major open-source contributions:
+   - Job title
+   - Company or organization
+   - Dates
+   - Location or remote status
+   - 2–3 achievement-focused bullets using action verbs
+   - Relevant technologies
+   - Link to company, if appropriate
+
+   Experience 1:
+   [TITLE, COMPANY, DATES, LOCATION, ACHIEVEMENTS, TECH STACK]
+
+   Experience 2:
+   [REPEAT]
+
+6. **Education and certifications**
+   - Degree, school, dates
+   - Relevant certifications
+   - Courses or bootcamps, if relevant
+
+7. **Testimonials** [optional]
+   - Add 1–3 short testimonials using this format:
+   - Quote: [TESTIMONIAL]
+   - Name: [NAME]
+   - Role and company: [ROLE, COMPANY]
+   - LinkedIn or profile link: [URL]
+
+8. **Contact**
+   - Professional email: [EMAIL]
+   - Contact form fields: Name, Email, Message
+   - GitHub: [URL]
+   - LinkedIn: [URL]
+   - WhatsApp: [URL]
+   - Availability and time zone
+   - Optional Calendly or booking link: [URL]
+
+9. **Footer**
+   - Copyright with current year
+   - Social links
+   - “Built with [tech stack]” line
+   - Back-to-top button
+
+## Content rules
+- Write all copy in a confident, clear, first-person voice.
+- Avoid generic phrases such as “passionate developer,” “hardworking,” or “team player.”
+- Use specific achievements, technologies, and outcomes wherever possible.
+- Do not invent experience, projects, metrics, certifications, or links.
+- If information is missing, insert proper remarkable template details.
+- Keep the About section concise and human.
+- Make each project case study answer: What was the problem? What did I build? What decisions did I make? What was the result?
+- Ensure project names, descriptions, and technologies match my resume.
+
+## Technical requirements
+Provide the complete code in separate files:
+- `index.html`
+- `styles.css`
+- `script.js`
+- `README.md`
+
+Use:
+- [HTML/CSS/JavaScript / React + Tailwind CSS / Next.js + Tailwind CSS]
+- Mobile-first CSS
+- CSS variables for colors, spacing, and typography
+- Responsive breakpoints
+- Accessible semantic HTML
+- Lazy loading for images
+- A working dark/light theme toggle
+- Smooth scrolling navigation
+- Simple form validation with clear error messages
+- No paid APIs, external dependencies, or services unless necessary
+
+## README requirements
+Include:
+- Project overview
+- Features
+- Tech stack
+- Local setup instructions
+- Folder structure
+- Deployment instructions for [Vercel / Netlify / GitHub Pages]
+- Customization guide
+- Screenshots placeholder
+- License suggestion
+
+## Final deliverables
+1. A complete portfolio website codebase.
+2. A polished homepage layout described section by section.
+3. Ready-to-use copy for every section.
+4. SEO title, meta description, Open Graph tags, and favicon guidance.
+5. Accessibility checklist.
+6. Deployment instructions.
+7. Suggestions for 3 portfolio projects I could build if I do not yet have enough real projects, tailored to my target role: [TARGET ROLE].
